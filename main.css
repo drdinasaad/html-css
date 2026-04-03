@@ -1,0 +1,317 @@
+
+
+body{
+    margin: 0;
+    padding: 0;
+}
+/* basic code */
+*{
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+}
+/* start css to the header */
+header{
+    width: 100%;
+    height: 600px;
+    background:url(img/download\ \(1\).jpg) center/cover no-repeat ;
+    overflow: hidden;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    padding: 20px 0px;
+    justify-content: space-between;
+}
+header nav .logo{
+    width: 20%;
+    text-align: center;
+}
+header nav .logo img{
+    max-width: 100%;
+    width: 190px;
+    border-radius: 30px;
+}
+.header nav .menu{
+    width: 60%; 
+}
+header nav .menu ul{
+    padding: 0;  
+}
+header nav .menu ul li{
+    list-style-type: none;
+    display: inline-block;
+    margin: 0px 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+
+}
+header nav .menu ul li a{
+    color: aliceblue;
+    text-decoration: none;
+}
+header nav .menu ul li a:hover{
+    color: brown;
+    transition: .2s ease-in-out;
+}
+/* start css the header text */
+header .header-text{
+    margin: 50px auto;
+    text-align: center;
+}
+header .header-text h3{
+    color: aliceblue;
+    font-size: 60px;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 170px;
+    text-transform: capitalize;
+}
+header .header-text h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: aliceblue;
+    /* margin-top: 10px; */
+    text-transform: capitalize;
+}
+header .header-text button{
+    width: 220px;
+    height: 60px;
+    background-color: brown;
+    border: 1px solid brown;
+    box-sizing: border-box;
+    text-align: center;
+    color: aliceblue;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+header .header-text button:hover{
+    background-color: transparent;
+    color: brown;
+}
+/* end css to the header */
+
+/* start css the service section */
+.services, .portfolio{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+.services{
+    margin-top: 50px;
+    padding: 25px 0px;
+    color: brown;
+
+}
+.services .title{
+    text-align: center;
+}
+.services .title h2,
+.portfolio .title h2{
+    font-size: 40px;
+    color: black;
+    text-transform: uppercase;
+    margin: 10px 0px;
+}
+.services.title p,
+.portfolio .title p{
+    color: brown;
+    text-transform: capitalize;
+    font-size: 16px;
+}
+.services .advs{
+    margin: 50px 0px;
+    padding: 20px 0px;
+}
+.services .advs .box{
+    width: 350px;
+    height: auto;
+    padding: 10px;
+    margin: 30px;
+    overflow: hidden;
+    text-align: center;
+    display: inline-block;
+}
+.services .box .icon{
+    width: 100px;
+     height: 100px;
+     margin: 10px auto;
+     background-color: brown;
+     border: 1px solid brown;
+     overflow: hidden;
+     border-radius: 50%;
+}
+.services .box .icon img{
+    max-width: 100%;
+    width: 50px;
+    height: 50px;
+    margin-top: 30px;
+
+}
+.services .box .text h4{
+    color: black;
+    text-transform: uppercase;
+    margin-top: 15px;
+}
+.services .box .text p{
+    line-height: 25px;
+    text-transform: capitalize;
+    font-size: 17px;
+    margin-top: 10px;
+
+}
+/* end css the service section */
+
+/* start  css to the portfolio section */
+.portfolio{
+    padding: 50px;
+    text-align:center ;
+    margin-top: 20px;
+}
+.portfolio .items{
+    margin-top: 30px;
+}
+.portfolio .items .item{
+    width: 300px;
+    height: auto;
+    border: 1px solid brown;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 20px;
+    overflow: hidden;
+}
+.portfolio .item-text {
+    padding: 20px 10px;
+    text-transform: capitalize;
+}
+.portfolio .item-text span{
+    color: brown;
+}
+.portfolio .item .item-img{
+    position: relative;
+}
+.portfolio .item .overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(165, 42, 42, .5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+
+}
+.portfolio .item .overlay button{
+    width: 120px;
+    height: 40px;
+    border: 1px solid brown;
+    color: brown;
+    border-radius: 6px;
+    text-transform: capitalize;
+    font-size: 15px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: .8 ease-in-out;
+}
+.portfolio .item .overlay button:hover{
+    background-color: black;
+}
+/* .portfolio .item .overlay:hover button{
+    top: 50%; 
+    transform: translate(-50%, -50%); 
+} */
+.portfolio .item:hover .overlay{
+        opacity: 1;
+        transition: .6 ease-in-out;
+
+}
+/* end the css to the portfolio section */
+
+/* start the css of team section */
+.team-section{
+    height: auto;
+    width: 100%;
+    background-color: rgb(237, 227, 227);
+    padding: 20px;
+    text-align: center;
+}
+.team-section .team-title{
+    text-transform: capitalize;
+    font-weight: bold;
+}
+.team-section .team-title h3{
+    font-weight: bold;
+    font-size: 40px;
+}
+.team-people .first-person{
+    width: 200px;
+    display: inline-block;
+    margin: 40px;
+}
+.team-people img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 5px;
+}
+.team-people .social img{
+    width: 30px;
+    height: 30px;
+}
+.person-title{
+    text-transform: capitalize;
+    margin: 20px;
+    font-size: 20px;
+}
+/* end the css of team section */
+
+/* start the css of contact */
+.contact{
+    background-color: rgb(54, 53, 53);
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    text-transform: uppercase;
+}
+.contact-title h3{
+    font-size: 40px;
+} 
+.contact-sec{
+    display: flex;
+    gap: 30px;
+}
+.contact-sec .info input{
+    width: 600px;
+    height: 60px;
+    margin: 40px;
+    border-radius: 10px;
+    display: block;
+}
+.contact-sec .para textarea{
+    height: 250px;
+     margin: 40px 0;
+    border-radius: 10px;
+    width: 400px;
+    display: inline-block;
+}
+.send button{
+    height: 40px;
+    width: 160px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: brown;
+    color: aliceblue;
+}
+.send button:hover{
+    background-color: black;
+    color: brown;
+}
+/* end the css of contact */
+
+
+
